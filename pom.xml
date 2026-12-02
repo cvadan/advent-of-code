@@ -12,6 +12,7 @@
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.libversion>6.1.3</junit.libversion>
+        <assertj.libversion>3.27.7</assertj.libversion>
         <maven.compiler.plugin.version>3.14.1</maven.compiler.plugin.version>
         <maven.surefire.plugin.version>3.5.4</maven.surefire.plugin.version>
     </properties>
@@ -21,6 +22,11 @@
             <artifactId>junit-jupiter</artifactId>
             <version>${junit.libversion}</version>
             <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <version>${assertj.libversion}</version>
         </dependency>
     </dependencies>
 
